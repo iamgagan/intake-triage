@@ -48,10 +48,19 @@ bun run dev
 
 Then open **http://localhost:3000** (redirects to `/intakes`).
 
+## Tests
+
+```bash
+bun test
+```
+
+The test suite currently covers the AI enrichment parsing and fallback behavior.
+
 ## Useful commands
 
 ```bash
 bun run build              # production build
+bun test                   # run tests
 bunx prisma migrate dev    # create/apply migrations
 bunx prisma studio         # inspect the SQLite database
 ```
